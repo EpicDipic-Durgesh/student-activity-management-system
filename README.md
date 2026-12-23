@@ -1,6 +1,6 @@
-# student-activity-management-system
+<!-- # student-activity-management-system
 Agile Requirement Engineering Project - Student Activity Management System
-
+ -->
 
 # Student Activity Management System
 
