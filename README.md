@@ -69,7 +69,7 @@ Requirement Analysis and Documentation.
 
 ## Developed By
 
-Ashish Prakash Ahire
+Durgesh Sudesh Mohane
 
 B.Sc. Computer Science
 
